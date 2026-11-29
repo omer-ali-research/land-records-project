@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:49:22.343855+00:00",
+  "generated_at": "2026-11-29T21:13:01.973130+00:00",
   "sources": [
     {
       "id": "maricopa",
@@ -94,7 +94,7 @@
       "id": "summit",
       "label": "Summit, OH (Akron)",
       "total_rows": 12348,
-      "checked_rows": 10666,
+      "checked_rows": 11095,
       "total_bar_label": "Rows with data (all tabs)",
       "checked_bar_label": "Rows checked (Checked_By)",
       "tabs_scanned": 13,
