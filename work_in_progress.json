@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:43:32.004755+00:00",
+  "generated_at": "2026-12-04T21:26:27.876556+00:00",
   "sources": [
     {
       "id": "maricopa",
@@ -49,7 +49,7 @@
       "id": "hennepin",
       "label": "Hennepin, MN (Minneapolis)",
       "total_rows": 35241,
-      "checked_rows": 26227,
+      "checked_rows": 26233,
       "total_bar_label": "Rows with data (all tabs)",
       "checked_bar_label": "Rows checked (Checked_by)",
       "tabs_scanned": 14,
@@ -96,7 +96,7 @@
       "id": "summit",
       "label": "Summit, OH (Akron)",
       "total_rows": 12348,
-      "checked_rows": 11628,
+      "checked_rows": 12225,
       "total_bar_label": "Rows with data (all tabs)",
       "checked_bar_label": "Rows checked (Checked_By)",
       "tabs_scanned": 13,
