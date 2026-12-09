@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:59:04.030478+00:00",
+  "generated_at": "2026-12-09T20:09:46.110183+00:00",
   "sources": [
     {
       "id": "maricopa",
@@ -49,7 +49,7 @@
       "id": "hennepin",
       "label": "Hennepin, MN (Minneapolis)",
       "total_rows": 35241,
-      "checked_rows": 26502,
+      "checked_rows": 26508,
       "total_bar_label": "Rows with data (all tabs)",
       "checked_bar_label": "Rows checked (Checked_by)",
       "tabs_scanned": 14,
@@ -105,6 +105,17 @@
         "'TOC' (#1 of 13): column 'Checked_By' not found in header row 1",
         "'Mortgage_Books' (#2 of 13): column 'Checked_By' not found in header row 1"
       ]
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile, AL (Mobile)",
+      "total_rows": 8173,
+      "checked_rows": 1655,
+      "total_bar_label": "Rows with data (all tabs)",
+      "checked_bar_label": "Rows checked (Checked_by)",
+      "tabs_scanned": 6,
+      "discovery_mode": "full",
+      "errors": []
     }
   ]
 }
