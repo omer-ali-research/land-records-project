@@ -1,30 +1,51 @@
 {
-  "generated_at": "2026-08-25T19:54:34.384355",
+  "generated_at": "2026-12-10T19:08:17.473407",
   "data_root": "",
   "totals": {
-    "num_counties": 13,
-    "rows_total": 118316,
-    "rows_with_address": 85107,
-    "rows_geocoded": 108060
+    "num_counties": 15,
+    "rows_total": 192513,
+    "rows_with_address": 161864,
+    "rows_geocoded": 163153
   },
   "counties": [
+    {
+      "county_id": "Maricopa County, AZ",
+      "county_name": "Maricopa County",
+      "state": "AZ",
+      "subfolder": "data_az_maricopa",
+      "primary_file": "data_az_maricopa/maricopa_cleaning_in_progress.csv",
+      "rows_total": 49080,
+      "rows_with_address": 47588,
+      "rows_geocoded": 48006,
+      "files": [
+        {
+          "file": "data_az_maricopa/maricopa_cleaning_in_progress.csv",
+          "role": "primary",
+          "raw_rows": 49080,
+          "unique_rows_added": 49080,
+          "rows_with_address": 47588,
+          "rows_geocoded": 48006,
+          "error": null
+        }
+      ]
+    },
     {
       "county_id": "Peoria County, IL",
       "county_name": "Peoria County",
       "state": "IL",
       "subfolder": "data_il_peoria",
       "primary_file": "data_il_peoria/peoria_all_geocoded_revised.csv",
-      "rows_total": 2090,
-      "rows_with_address": 1110,
-      "rows_geocoded": 2056,
+      "rows_total": 2061,
+      "rows_with_address": 2017,
+      "rows_geocoded": 2033,
       "files": [
         {
           "file": "data_il_peoria/peoria_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 2090,
-          "unique_rows_added": 2090,
-          "rows_with_address": 1110,
-          "rows_geocoded": 2056,
+          "raw_rows": 2061,
+          "unique_rows_added": 2061,
+          "rows_with_address": 2017,
+          "rows_geocoded": 2033,
           "error": null
         }
       ]
@@ -35,17 +56,17 @@
       "state": "IN",
       "subfolder": "data_in_marion",
       "primary_file": "data_in_marion/marion_all_geocoded_revised.csv",
-      "rows_total": 23831,
+      "rows_total": 24208,
       "rows_with_address": 0,
-      "rows_geocoded": 22088,
+      "rows_geocoded": 0,
       "files": [
         {
           "file": "data_in_marion/marion_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 23831,
-          "unique_rows_added": 23831,
+          "raw_rows": 24208,
+          "unique_rows_added": 24208,
           "rows_with_address": 0,
-          "rows_geocoded": 22088,
+          "rows_geocoded": 0,
           "error": null
         }
       ]
@@ -56,17 +77,17 @@
       "state": "MA",
       "subfolder": "data_ma_hampden",
       "primary_file": "data_ma_hampden/springfield_all_geocoded_revised.csv",
-      "rows_total": 4786,
-      "rows_with_address": 3934,
-      "rows_geocoded": 3933,
+      "rows_total": 4491,
+      "rows_with_address": 3686,
+      "rows_geocoded": 3967,
       "files": [
         {
           "file": "data_ma_hampden/springfield_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 4786,
-          "unique_rows_added": 4786,
-          "rows_with_address": 3934,
-          "rows_geocoded": 3933,
+          "raw_rows": 4491,
+          "unique_rows_added": 4491,
+          "rows_with_address": 3686,
+          "rows_geocoded": 3967,
           "error": null
         }
       ]
@@ -77,17 +98,17 @@
       "state": "MD",
       "subfolder": "data_md_baltimore_city",
       "primary_file": "data_md_baltimore_city/baltimore_all_geocoded_revised.csv",
-      "rows_total": 13765,
-      "rows_with_address": 13696,
-      "rows_geocoded": 13677,
+      "rows_total": 15270,
+      "rows_with_address": 15206,
+      "rows_geocoded": 15182,
       "files": [
         {
           "file": "data_md_baltimore_city/baltimore_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 13765,
-          "unique_rows_added": 13765,
-          "rows_with_address": 13696,
-          "rows_geocoded": 13677,
+          "raw_rows": 15270,
+          "unique_rows_added": 15270,
+          "rows_with_address": 15206,
+          "rows_geocoded": 15182,
           "error": null
         }
       ]
@@ -98,17 +119,17 @@
       "state": "MD",
       "subfolder": "data_md_baltimore_county",
       "primary_file": "data_md_baltimore_county/baltimorecounty_all_geocoded_revised.csv",
-      "rows_total": 12854,
-      "rows_with_address": 12083,
-      "rows_geocoded": 12127,
+      "rows_total": 12851,
+      "rows_with_address": 11300,
+      "rows_geocoded": 12488,
       "files": [
         {
           "file": "data_md_baltimore_county/baltimorecounty_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 12854,
-          "unique_rows_added": 12854,
-          "rows_with_address": 12083,
-          "rows_geocoded": 12127,
+          "raw_rows": 12851,
+          "unique_rows_added": 12851,
+          "rows_with_address": 11300,
+          "rows_geocoded": 12488,
           "error": null
         }
       ]
@@ -119,17 +140,17 @@
       "state": "NC",
       "subfolder": "data_nc_guilford",
       "primary_file": "data_nc_guilford/guilford_all_years_geocoded_revised.csv",
-      "rows_total": 6154,
-      "rows_with_address": 5816,
-      "rows_geocoded": 5779,
+      "rows_total": 6557,
+      "rows_with_address": 6208,
+      "rows_geocoded": 6172,
       "files": [
         {
           "file": "data_nc_guilford/guilford_all_years_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 6154,
-          "unique_rows_added": 6154,
-          "rows_with_address": 5816,
-          "rows_geocoded": 5779,
+          "raw_rows": 6557,
+          "unique_rows_added": 6557,
+          "rows_with_address": 6208,
+          "rows_geocoded": 6172,
           "error": null
         }
       ]
@@ -140,17 +161,17 @@
       "state": "NC",
       "subfolder": "data_nc_mecklenburg",
       "primary_file": "data_nc_mecklenburg/mecklenburg_all_geocoded_revised.csv",
-      "rows_total": 12249,
-      "rows_with_address": 10966,
-      "rows_geocoded": 10905,
+      "rows_total": 12726,
+      "rows_with_address": 12352,
+      "rows_geocoded": 12293,
       "files": [
         {
           "file": "data_nc_mecklenburg/mecklenburg_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 12249,
-          "unique_rows_added": 12249,
-          "rows_with_address": 10966,
-          "rows_geocoded": 10905,
+          "raw_rows": 12726,
+          "unique_rows_added": 12726,
+          "rows_with_address": 12352,
+          "rows_geocoded": 12293,
           "error": null
         }
       ]
@@ -161,17 +182,17 @@
       "state": "NH",
       "subfolder": "data_nh_hillsborough",
       "primary_file": "data_nh_hillsborough/hillsborough_all_geocoded_revised.csv",
-      "rows_total": 1986,
-      "rows_with_address": 1713,
-      "rows_geocoded": 1715,
+      "rows_total": 1943,
+      "rows_with_address": 1683,
+      "rows_geocoded": 1684,
       "files": [
         {
           "file": "data_nh_hillsborough/hillsborough_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 1986,
-          "unique_rows_added": 1986,
-          "rows_with_address": 1713,
-          "rows_geocoded": 1715,
+          "raw_rows": 1943,
+          "unique_rows_added": 1943,
+          "rows_with_address": 1683,
+          "rows_geocoded": 1684,
           "error": null
         }
       ]
@@ -182,17 +203,17 @@
       "state": "NY",
       "subfolder": "data_ny_onondaga",
       "primary_file": "data_ny_onondaga/onondaga_all_geocoded_revised.csv",
-      "rows_total": 5091,
-      "rows_with_address": 4565,
-      "rows_geocoded": 4665,
+      "rows_total": 5047,
+      "rows_with_address": 5041,
+      "rows_geocoded": 4605,
       "files": [
         {
           "file": "data_ny_onondaga/onondaga_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 5091,
-          "unique_rows_added": 5091,
-          "rows_with_address": 4565,
-          "rows_geocoded": 4665,
+          "raw_rows": 5047,
+          "unique_rows_added": 5047,
+          "rows_with_address": 5041,
+          "rows_geocoded": 4605,
           "error": null
         }
       ]
@@ -203,17 +224,17 @@
       "state": "OK",
       "subfolder": "data_ok_tulsa",
       "primary_file": "data_ok_tulsa/tulsa_all_geocoded_revised.csv",
-      "rows_total": 22964,
-      "rows_with_address": 19723,
-      "rows_geocoded": 19618,
+      "rows_total": 20035,
+      "rows_with_address": 19522,
+      "rows_geocoded": 19543,
       "files": [
         {
           "file": "data_ok_tulsa/tulsa_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 22964,
-          "unique_rows_added": 22964,
-          "rows_with_address": 19723,
-          "rows_geocoded": 19618,
+          "raw_rows": 20035,
+          "unique_rows_added": 20035,
+          "rows_with_address": 19522,
+          "rows_geocoded": 19543,
           "error": null
         }
       ]
@@ -224,17 +245,17 @@
       "state": "PA",
       "subfolder": "data_pa_berks",
       "primary_file": "data_pa_berks/berks_all_geocoded_revised.csv",
-      "rows_total": 2437,
-      "rows_with_address": 2244,
-      "rows_geocoded": 2437,
+      "rows_total": 2177,
+      "rows_with_address": 2035,
+      "rows_geocoded": 2035,
       "files": [
         {
           "file": "data_pa_berks/berks_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 2437,
-          "unique_rows_added": 2437,
-          "rows_with_address": 2244,
-          "rows_geocoded": 2437,
+          "raw_rows": 2177,
+          "unique_rows_added": 2177,
+          "rows_with_address": 2035,
+          "rows_geocoded": 2035,
           "error": null
         }
       ]
@@ -261,22 +282,43 @@
       ]
     },
     {
+      "county_id": "Bexar County, TX",
+      "county_name": "Bexar County",
+      "state": "TX",
+      "subfolder": "data_tx_bexar",
+      "primary_file": "data_tx_bexar/bexar_all_geocoded_revised.csv",
+      "rows_total": 26253,
+      "rows_with_address": 25654,
+      "rows_geocoded": 25742,
+      "files": [
+        {
+          "file": "data_tx_bexar/bexar_all_geocoded_revised.csv",
+          "role": "primary",
+          "raw_rows": 26253,
+          "unique_rows_added": 26253,
+          "rows_with_address": 25654,
+          "rows_geocoded": 25742,
+          "error": null
+        }
+      ]
+    },
+    {
       "county_id": "Galveston County, TX",
       "county_name": "Galveston County",
       "state": "TX",
       "subfolder": "data_tx_galveston",
       "primary_file": "data_tx_galveston/galveston_all_geocoded_revised.csv",
-      "rows_total": 3274,
-      "rows_with_address": 2626,
-      "rows_geocoded": 2626,
+      "rows_total": 2979,
+      "rows_with_address": 2941,
+      "rows_geocoded": 2969,
       "files": [
         {
           "file": "data_tx_galveston/galveston_all_geocoded_revised.csv",
           "role": "primary",
-          "raw_rows": 3274,
-          "unique_rows_added": 3274,
-          "rows_with_address": 2626,
-          "rows_geocoded": 2626,
+          "raw_rows": 2979,
+          "unique_rows_added": 2979,
+          "rows_with_address": 2941,
+          "rows_geocoded": 2969,
           "error": null
         }
       ]

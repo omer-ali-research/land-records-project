@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-02T20:12:26.862405",
+  "generated_at": "2026-12-10T19:08:37.048260",
   "periods": [
     "1935-40",
     "1950",
@@ -18,7 +18,7 @@
       "maps_slug": "baltimore_md_metro",
       "geojson": "maps/baltimore_md_metro.geojson",
       "boundary": "maps/boundaries/baltimore_md_metro_boundary.geojson",
-      "feature_count": 25315,
+      "feature_count": 26857,
       "bounds": [
         [
           38.924224337,
@@ -48,20 +48,44 @@
       "maps_slug": "berks_pa",
       "geojson": "maps/berks_pa.geojson",
       "boundary": "maps/boundaries/berks_pa_boundary.geojson",
-      "feature_count": 2182,
+      "feature_count": 2035,
       "bounds": [
         [
-          40.102064975000005,
-          -76.24185724
+          40.135857475,
+          -76.23122258500001
         ],
         [
-          41.305443525,
-          -75.54889376
+          40.595801025,
+          -75.595458115
         ]
       ],
       "census_tract_black_share_by_year": {
         "1960": "maps/census_tracts/berks_pa_black_share_1960.geojson",
         "1970": "maps/census_tracts/berks_pa_black_share_1970.geojson"
+      }
+    },
+    {
+      "county_id": "Bexar County, TX",
+      "county_name": "Bexar County",
+      "state": "TX",
+      "geoid": "48029",
+      "maps_slug": "bexar_tx",
+      "geojson": "maps/bexar_tx.geojson",
+      "boundary": "maps/boundaries/bexar_tx_boundary.geojson",
+      "feature_count": 25742,
+      "bounds": [
+        [
+          29.11872295,
+          -98.792739025
+        ],
+        [
+          29.75366605,
+          -98.233065075
+        ]
+      ],
+      "census_tract_black_share_by_year": {
+        "1960": "maps/census_tracts/bexar_tx_black_share_1960.geojson",
+        "1970": "maps/census_tracts/bexar_tx_black_share_1970.geojson"
       }
     },
     {
@@ -72,15 +96,15 @@
       "maps_slug": "galveston_tx",
       "geojson": "maps/galveston_tx.geojson",
       "boundary": "maps/boundaries/galveston_tx_boundary.geojson",
-      "feature_count": 2328,
+      "feature_count": 2969,
       "bounds": [
         [
           29.243020195,
-          -95.335111655
+          -95.272344125
         ],
         [
           29.582922505,
-          -94.345156645
+          -94.348145575
         ]
       ],
       "census_tract_black_share_by_year": {
@@ -96,15 +120,15 @@
       "maps_slug": "guilford_nc",
       "geojson": "maps/guilford_nc.geojson",
       "boundary": "maps/boundaries/guilford_nc_boundary.geojson",
-      "feature_count": 5779,
+      "feature_count": 6172,
       "bounds": [
         [
-          35.88789877,
-          -80.258459735
+          35.88733069,
+          -80.069807033
         ],
         [
-          36.25732343,
-          -79.508034565
+          36.26925311,
+          -79.517018027
         ]
       ],
       "census_tract_black_share_by_year": {
@@ -121,15 +145,15 @@
       "maps_slug": "hampden_ma",
       "geojson": "maps/hampden_ma.geojson",
       "boundary": "maps/boundaries/hampden_ma_boundary.geojson",
-      "feature_count": 3767,
+      "feature_count": 3967,
       "bounds": [
         [
-          -39.347705315000006,
-          -90.842495965
+          40.366413810000005,
+          -80.303441015
         ],
         [
-          57.888249215,
-          149.517772865
+          42.52826339,
+          -71.802381085
         ]
       ],
       "census_tract_black_share_by_year": {
@@ -146,15 +170,15 @@
       "maps_slug": "hillsborough_nh",
       "geojson": "maps/hillsborough_nh.geojson",
       "boundary": "maps/boundaries/hillsborough_nh_boundary.geojson",
-      "feature_count": 1715,
+      "feature_count": 1684,
       "bounds": [
         [
           42.67236761,
-          -73.729870075
+          -73.70638477
         ],
         [
           43.33715679,
-          -70.673863825
+          -71.16705522999999
         ]
       ],
       "census_tract_black_share_by_year": {
@@ -163,29 +187,27 @@
       }
     },
     {
-      "county_id": "Marion County, IN",
-      "county_name": "Marion County",
-      "state": "IN",
-      "geoid": "18097",
-      "maps_slug": "marion_in",
-      "geojson": "maps/marion_in.geojson",
-      "boundary": "maps/boundaries/marion_in_boundary.geojson",
-      "feature_count": 19526,
+      "county_id": "Maricopa County, AZ",
+      "county_name": "Maricopa County",
+      "state": "AZ",
+      "geoid": "04013",
+      "maps_slug": "maricopa_az",
+      "geojson": "maps/maricopa_az.geojson",
+      "boundary": "maps/boundaries/maricopa_az_boundary.geojson",
+      "feature_count": 48006,
       "bounds": [
         [
-          39.62080905,
-          -86.3425146
+          32.88982455,
+          -113.25422885
         ],
         [
-          39.93976395,
-          -85.9334554
+          34.02901645,
+          -111.50136015
         ]
       ],
       "census_tract_black_share_by_year": {
-        "1940": "maps/census_tracts/marion_in_black_share_1940.geojson",
-        "1950": "maps/census_tracts/marion_in_black_share_1950.geojson",
-        "1960": "maps/census_tracts/marion_in_black_share_1960.geojson",
-        "1970": "maps/census_tracts/marion_in_black_share_1970.geojson"
+        "1960": "maps/census_tracts/maricopa_az_black_share_1960.geojson",
+        "1970": "maps/census_tracts/maricopa_az_black_share_1970.geojson"
       }
     },
     {
@@ -196,15 +218,15 @@
       "maps_slug": "mecklenburg_nc",
       "geojson": "maps/mecklenburg_nc.geojson",
       "boundary": "maps/boundaries/mecklenburg_nc_boundary.geojson",
-      "feature_count": 10725,
+      "feature_count": 12293,
       "bounds": [
         [
-          34.817816615000005,
-          -82.519880585
+          35.02889046000001,
+          -81.03612599
         ],
         [
-          35.817716284999996,
-          -78.576380915
+          35.528077939999996,
+          -80.58682021
         ]
       ],
       "census_tract_black_share_by_year": {
@@ -220,14 +242,14 @@
       "maps_slug": "onondaga_ny",
       "geojson": "maps/onondaga_ny.geojson",
       "boundary": "maps/boundaries/onondaga_ny_boundary.geojson",
-      "feature_count": 4665,
+      "feature_count": 4605,
       "bounds": [
         [
-          42.768425154999996,
+          42.767802295,
           -77.04047357500001
         ],
         [
-          43.361865145,
+          43.361894805,
           -75.682691325
         ]
       ],
@@ -246,15 +268,15 @@
       "maps_slug": "peoria_il",
       "geojson": "maps/peoria_il.geojson",
       "boundary": "maps/boundaries/peoria_il_boundary.geojson",
-      "feature_count": 2056,
+      "feature_count": 2033,
       "bounds": [
         [
           40.547915599999996,
-          -89.999386295
+          -89.9993633
         ],
         [
           40.9507004,
-          -89.457057805
+          -89.4575407
         ]
       ],
       "census_tract_black_share_by_year": {
@@ -273,11 +295,11 @@
       "feature_count": 6288,
       "bounds": [
         [
-          39.89630405,
+          39.8981762,
           -75.28736260000001
         ],
         [
-          40.14428695,
+          40.1441978,
           -74.9496494
         ]
       ],
@@ -296,15 +318,15 @@
       "maps_slug": "tulsa_ok",
       "geojson": "maps/tulsa_ok.geojson",
       "boundary": "maps/boundaries/tulsa_ok_boundary.geojson",
-      "feature_count": 19453,
+      "feature_count": 19543,
       "bounds": [
         [
-          35.281925375,
-          -97.582751055
+          35.337614435,
+          -97.255872205
         ],
         [
-          47.296374525,
-          -72.768534045
+          47.293722665,
+          -76.00737669499999
         ]
       ],
       "census_tract_black_share_by_year": {
