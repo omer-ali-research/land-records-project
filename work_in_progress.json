@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:28:54.511542+00:00",
+  "generated_at": "2026-12-12T06:25:48.873823+00:00",
   "sources": [
     {
       "id": "maricopa",
@@ -49,7 +49,7 @@
       "id": "hennepin",
       "label": "Hennepin, MN (Minneapolis)",
       "total_rows": 35241,
-      "checked_rows": 26508,
+      "checked_rows": 26572,
       "total_bar_label": "Rows with data (all tabs)",
       "checked_bar_label": "Rows checked (Checked_by)",
       "tabs_scanned": 14,
@@ -110,7 +110,7 @@
       "id": "mobile",
       "label": "Mobile, AL (Mobile)",
       "total_rows": 8173,
-      "checked_rows": 1694,
+      "checked_rows": 1749,
       "total_bar_label": "Rows with data (all tabs)",
       "checked_bar_label": "Rows checked (Checked_by)",
       "tabs_scanned": 6,
